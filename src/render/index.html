@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Wall Controller</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="grid-container" class="mode-operation">
+    <webview id="wv-0" class="panel"></webview>
+    <webview id="wv-1" class="panel"></webview>
+    <webview id="wv-2" class="panel"></webview>
+    <webview id="wv-3" class="panel"></webview>
+    <webview id="wv-4" class="panel"></webview>
+    <webview id="wv-5" class="panel"></webview>
+    <webview id="wv-presentation" class="panel presentation hidden"></webview>
+  </div>
+
+  <!-- Nova Interface de Configuração -->
+  <div id="settings-modal" class="hidden">
+    <div class="settings-content">
+      <h2>Configuração de Links</h2>
+      <p>Insira as URLs para cada painel (TV 1 a 6) e para a tela de Apresentação.</p>
+      
+      <form id="settings-form">
+        <div class="input-group">
+          <label>TV 1 (Sup. Esq.):</label> <input type="text" id="url-0">
+        </div>
+        <div class="input-group">
+          <label>TV 2 (Sup. Meio):</label> <input type="text" id="url-1">
+        </div>
+        <div class="input-group">
+          <label>TV 3 (Sup. Dir.):</label> <input type="text" id="url-2">
+        </div>
+        <div class="input-group">
+          <label>TV 4 (Inf. Esq.):</label> <input type="text" id="url-3">
+        </div>
+        <div class="input-group">
+          <label>TV 5 (Inf. Meio):</label> <input type="text" id="url-4">
+        </div>
+        <div class="input-group">
+          <label>TV 6 (Inf. Dir.):</label> <input type="text" id="url-5">
+        </div>
+        <hr>
+        <div class="input-group presentation-group">
+          <label>Tela de Apresentação Única:</label> 
+          <input type="text" id="url-presentation">
+        </div>
+        
+        <div class="actions">
+          <button type="button" id="btn-cancel">Cancelar</button>
+          <button type="submit" id="btn-save">Salvar e Aplicar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
